@@ -1,0 +1,136 @@
+/* 全局样式 */
+
+/* 页面容器 */
+.page-container {
+  padding: 20px;
+}
+
+/* 搜索栏 */
+.search-bar {
+  margin-bottom: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+/* 表格工具栏 */
+.table-toolbar {
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 分页 */
+.pagination {
+  margin-top: 16px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* 表单对话框 */
+.dialog-form {
+  .el-form-item {
+    margin-bottom: 18px;
+  }
+}
+
+/* 统计卡片 */
+.stat-card {
+  .stat-value {
+    font-size: 28px;
+    font-weight: bold;
+    color: #303133;
+  }
+  .stat-label {
+    font-size: 14px;
+    color: #909399;
+    margin-top: 8px;
+  }
+}
+
+/* 主体布局 */
+.layout-container {
+  height: 100vh;
+  display: flex;
+}
+
+/* 侧边栏样式 */
+.sidebar {
+  background-color: #304156;
+  transition: width 0.3s;
+  overflow-x: hidden;
+  overflow-y: auto;
+
+  .logo-container {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #263445;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .el-menu {
+    border-right: none;
+  }
+}
+
+/* 头部样式 */
+.header {
+  height: 60px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  box-shadow: 0 1px 4px rgba(0, 21, 41, 0.08);
+
+  .header-left {
+    display: flex;
+    align-items: center;
+  }
+
+  .header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    .avatar-container {
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+      
+      .user-name {
+        margin-left: 8px;
+        font-size: 14px;
+        color: #606266;
+      }
+    }
+  }
+}
+
+/* 主内容区 */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: #f0f2f5;
+}
+
+.content-wrapper {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+/* 卡片样式覆盖 - 确保表格不设置固定宽度 */
+.el-table th, .el-table td {
+  word-break: break-all;
+}
